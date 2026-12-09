@@ -77,8 +77,5 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 |  |
 | ------- |
 | [0724-find-pivot-index](https://github.com/Pnkajbhatt/neetcode-submissions/tree/master/0724-find-pivot-index) |
-## Prefix Sum
-|  |
-| ------- |
-| [0724-find-pivot-index](https://github.com/Pnkajbhatt/neetcode-submissions/tree/master/0724-find-pivot-index) |
+
 <!---LeetCode Topics End-->
